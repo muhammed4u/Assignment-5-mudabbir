@@ -42,7 +42,7 @@
   align-items: center;
   gap: 16px;
   flex: 1;
-  min-width: 0; /* allow children to shrink */
+  min-width: 0;
 }
 
 .c-head {
@@ -74,7 +74,7 @@
   align-items: center;
   gap: 8px;
   white-space: nowrap;
-  margin-left: auto; /* push status to the left in RTL layout */
+  margin-left: auto;
 }
 
 .val {

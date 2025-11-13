@@ -9,11 +9,16 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="css/styles.css
   " />
+  <style>
+  .bars .bar-pair { gap: 32px !important; }
+  .card-logo i, .pp-logo i{ font-size:36px; color:rgba(255,255,255,0.95); display:block; width:60px; height:40px; text-align:center; }
+  .pp-logo{ width:72px; height:72px; display:flex; align-items:center; justify-content:center; color:#fff; }
+  .card-logo{ position:absolute; top:20px; left:18px; width:60px; height:40px; display:flex; align-items:center; justify-content:center; }
+  </style>
   <link rel="stylesheet" href="css/categories.css" />
   <link rel="stylesheet" href="css/income-expense.css" />
   </head>
   <body>
-    <!-- RIGHT fixed sidebar -->
     <aside class="sidebar" aria-label="الشريط الجانبي">
       <div class="sidebar-brand">
         <div class="sidebar-logo-wrapper">
@@ -73,11 +78,8 @@
       </section>
     </aside>
 
-    <!-- Main content -->
     <main class="main">
-      <!-- Top bar -->
       <header class="top">
-        <!-- Profile on the left (starts) -->
         <div class="profile">
           <div class="avatar" style="background-image:url('https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-2.jpg'); background-size:cover; background-position:center;" role="img" aria-label="صورة سيف أسامة"></div>
           <div>
@@ -96,7 +98,6 @@
           </button>
         </div>
 
-        <!-- Brand block on the right (ends) -->
         <div class="brand-inline" aria-hidden="true">
           <div class="status-pill"><span class="dot"></span> متصل</div>
           <div class="brand-text">
@@ -106,7 +107,6 @@
           <div class="brand-box"><i class="fa-solid fa-layer-group"></i></div>
         </div>
       </header>
-      <!-- KPIs -->
       <section class="grid kpis">
         <article class="panel kpi">
           <div class="kpi-h">الرصيد الحالي</div>
@@ -125,7 +125,6 @@
         </article>
       </section>
 
-      <!-- Transactions + Recent -->
       <section class="grid mid">
         <article class="panel recent">
           <div class="panel-head">
@@ -211,7 +210,7 @@
                 <tr>
                   <td>
                     <div class="tx-info">
-                      <img src="Images/avatar-1.jpg" class="person-img"/>
+                      <img src="Images/avatar-4.jpg" class="person-img"/>
                       <div>
                         <div class="tx-name">عمر المهدي</div>
                         <div class="tx-type">دفع فاتورة مقسمة</div>
@@ -425,9 +424,7 @@
         </article>
       </section>
 
-      <!-- Lower area -->
       <section class="grid low">
-        <!-- Analysis -->
   <article class="panel analysis">
           <div class="panel-head">
             <h2 class="h2">الدخل مقابل المصروفات</h2>
@@ -485,7 +482,6 @@
           </div>
         </article>
 
-        <!-- Payment Methods -->
   <article class="panel pay">
           <div class="panel-head">
             <h2 class="h2">وسائل الدفع</h2>
@@ -493,11 +489,10 @@
           </div>
 
           <div class="cards">
-            <!-- Visa -->
             <div class="flip visa">
               <div class="flip__inner">
                 <div class="flip__front">
-                  <img class="card-logo" src="icons/cc-visa-brands-solid-full.png" alt="Visa" />
+                  <div class="card-logo" aria-hidden="true"><i class="fa-brands fa-cc-visa"></i></div>
                   <div class="card-toggle" aria-hidden="true"></div>
                   <div class="visa-badge">أساسية</div>
                   <div class="chip"></div>
@@ -519,11 +514,10 @@
               </div>
             </div>
 
-            <!-- Master -->
             <div class="flip master">
               <div class="flip__inner">
                 <div class="flip__front">
-                  <img class="card-logo" src="icons/cc-mastercard-brands-solid-full.png" alt="Mastercard" />
+                  <div class="card-logo" aria-hidden="true"><i class="fa-brands fa-cc-mastercard"></i></div>
                   <div class="card-toggle" aria-hidden="true"></div>
                   <div class="chip"></div>
                   <div class="num">•••• •••• •••• 8901</div>
@@ -546,7 +540,7 @@
             <div class="flip paypal" tabindex="0">
               <div class="flip__inner">
                 <div class="flip__front">
-                  <img class="pp-logo" src="icons/paypal-brands-solid-full.png" alt="PayPal"/>
+                  <div class="pp-logo" aria-hidden="true"><i class="fa-brands fa-paypal"></i></div>
                   <div class="card-toggle" aria-hidden="true"></div>
                   <div class="pp-col">
                     <div class="pp-title">حساب Paypal</div>
@@ -636,7 +630,6 @@
             </div>
 
             <div class="cats">
-              <!-- Category styled like the budget-total block -->
               <div class="cat cat-entertainment">
                 <div class="cat-top">
                   <div class="cat-right">
@@ -702,8 +695,6 @@
               </div>
             </div>
           </article>
-
-          <!-- bills-panel removed from here; placed under Recent Activities in the mid section -->
 
 
         </section>
